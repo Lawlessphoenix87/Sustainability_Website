@@ -1,14 +1,57 @@
+    /* Main website color palette - River & Prairie */
+    :root {
+        --forest-green: #244C43;
+        --river-blue: #367D91;
+        --sage-green: #8BAE9B;
+        --prairie-gold: #C9A66B;
+        --warm-sand: #F2EBDD;
+    }
+
+    /* Overall appearance of the homepage*/
+    .home-page {
+        background-color: var(--warm-sand);
+        color: var(--forest-green);
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding: 15px;
+        box-sizing: border-box;
+        font-family:'Trebuchet MS', sans-serif;
+        line-height: 1.6;
+    }
+
      /* Selects all h1 headings on this page */
     h1 {
 
          font-family: 'Courier New', Courier, monospace;
-            color: lightblue;
-
+         color: var(--forest-green);
+            text-align:center;
     }
 
     ul {
          font-family: 'Courier New', Courier, monospace;
-            color: green;
+            color: var(--river-blue);
+    }
+
+    /* Keep images within the page content */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Creator credit beneath the main title */
+    .creator-credit {
+        font-family:'Courier New', Courier, monospace;
+        font-size: 14px;
+        color: var(--river-blue);
+        margin-top: -10px;
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    /* Places the subtitle of the Main header on its own line */
+    .subtitle {
+        display: block;
     }
 
     /* Selects the element with the moving box class */
@@ -21,6 +64,228 @@
         /* Gives the box a blue background */
         background-color: rgb(0, 240, 240);
     }
+
+    /* Main navigation bar */
+    .main-nav {
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap: 12px;
+        background-color:var(--forest-green);
+        padding: 12px;
+        border-radius: 8pxl
+    }
+
+    /* Navigation links */
+    .main-nav a,
+    .drop-button {
+        color:var(--warm-sand);
+        text-decoration:none;
+        font-family:'Courier New', Courier, monospace;
+        font-size: 16px;
+        padding: 10px 15px;
+        border: none;
+        background: none;
+        cursor:pointer;
+    }
+
+    /* Hide dropdown menu by default */
+    .dropdown-content {
+        display:none;
+        position:absolute;
+        top:100%;
+        left: 0;
+        background-color:var(--forest-green);
+        min-width: 160px;
+        z-index: 10;
+    }
+
+    /* Show dropdown when hovering over Menu */
+    .dropdown:hover .dropdown-content {
+        display:block;
+    }
+
+    /* Navigation button hover effect */
+    .main-nav a:hover,
+    .drop-button:hover {
+        background-color:var(--prairie-gold);
+        color:var(--forest-green);
+        border-radius: 5px;
+        transition: 0.3s;
+    }
+
+    /* Dropdown link appearance */
+    .dropdown-content a {
+        display:block;
+        padding: 12px 15px;
+    }
+
+    /* Keeps the dropdown positioned relative to More button */
+    .dropdown {
+        position:relative;
+    }
+
+    /* Homepage section styling */
+    .home-content section {
+        margin: 35px 0;
+        padding: 25px;
+        background-color:white;
+        border-radius: 12px;
+    }
+
+    /* Section heading */
+    .home-content h2 {
+        font-family:'Courier New', Courier, monospace;
+        color: var(--forest-green);
+        margin-top: 0;
+    }
+    
+    /* Homepage hero section */
+    .hero {
+        background-color:var(--sage-green) !important;
+        padding:40px;
+        border-radius: 12px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    /* Homepage lists */
+    .home-content ul {
+        padding-left: 25px;
+    }
+
+    .home-content li {
+        margin-bottom: 10px;
+        line-height: 1.6;
+    }
+
+    /* Homepage links */
+    .home-content a {
+        color:var(--river-blue);
+        font-weight:bold;
+        text-decoration: none;
+        border-bottom: 2px solid var(--prairie-gold);
+        transition: 0.3s;
+    }
+
+    .home-content a:hover {
+        color:var(--forest-green);
+        border-bottom-color:var(--forest-green);
+    }
+
+    /* Interactive feature */
+    .interactive-feature {
+        text-align:center;
+        background-color:var(--river-blue) !important;
+        color:white;
+    }
+
+    .interactive-feature h2 {
+        color:white;
+    }
+
+    .interactive-feature a {
+        display:inline-block;
+        margin-top: 15px;
+        padding: 12px 20px;
+        background-color:var(--prairie-gold);
+        color:var(--forest-green);
+        border:none;
+        border-radius: 6px;
+    }
+
+    .interactive-feature a:hover {
+        background-color:var(--warm-sand);
+        border:none;
+    }
+
+    /* Hero banner layout */
+    .hero {
+        display:block;
+        padding: 0 !important;
+        overflow: hidden;
+    }
+
+    .hero-content {
+        padding: 35px 60px;
+        text-align: center;
+        max-width: 850px;
+        margin: 0 auto;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        display:block;
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        border-radius: 0px;
+    }
+
+    .image-caption {
+        font-size: 12px;
+        font-style:italic;
+        text-align:center;
+        color:var(--forest-green);
+        margin-top: 8px;
+    }
+
+    /* Main website header */
+    .site-header {
+        background-color:var(--forest-green);
+        color:var(--warm-sand);
+        text-align:center;
+        padding: 20px 20px 10px;
+        border-radius: 12px 12px 0 0;
+    }
+
+    /* Main title inside header */
+    .site-header h1 {
+        color:var(--warm-sand);
+        margin-top: 0;
+        margin-bottom: 8px;
+    }
+
+    /* Creator credit inside header */
+    .site-header .creator-credit {
+        color:var(--sage-green);
+        margin-bottom: 10px;
+    }
+
+    /* Navigation inside header */
+    .site-header .main-nav {
+        background-color: transparent;
+        border-radius: 0;
+        padding: 8px 0;
+    }
+
+    /* Remove space between header and hero image and keep it square against the header */
+    .home-content .hero {
+        margin-top: 0;
+        border-radius: 0;
+    }
+
+
+    /* --------------------------- Below is all for the dam animation page --------------------------------- */
 
     /* Main container for the dam illustration */
     .dam-scene {
@@ -47,7 +312,7 @@
         height: 180px;
 
         /* Gives the water the blue color */
-        background-color:dodgerblue;
+        background-color:var(--river-blue);
 
         /* Positions the water toward the left side */
         position:absolute;
@@ -116,7 +381,7 @@
         height: 40px;
 
         /* Sets the water color to blue */
-        background-color:dodgerblue;
+        background-color:var(--river-blue);
 
         /* Sets the position to the right of the dam */
         position:absolute;
@@ -129,7 +394,7 @@
         z-index: 2;
 
         /* Creates alternating shades of blue */
-        background-image:repeating-linear-gradient(110deg, dodgerblue 0px, dodgerblue 20px, deepskyblue 20px, deepskyblue 40px);
+        background-image:repeating-linear-gradient(110deg, var(--river-blue) 0px, var(--river-blue) 20px, dodgerblue 25px, lightblue 40px);
 
         /* Sets the size of the repeating water pattern */
         background-size: 100px 100%;
@@ -167,3 +432,7 @@
         left: 145px;
         top: -5px;
     }
+
+
+
+

@@ -1,318 +1,230 @@
 <!DOCTYPE html>
 <html>
 
+        <!-- Page information and stylesheet -->
     <head>
-        <title > THIS DAM THING: How Dams Change the River</title>
+        <title>THIS DAM THING: How Dams Change Our Rivers</title>
         <link rel="stylesheet" href="CSS/style.css">
     </head>
-    <body>
-         
-        <h1 id="theTop"><i>The Rivers Over Time</i></h1>
-        <ul>
-            <li><a href="#Skip"> Skip some lines</a></li>
-            <li><a href="#Tricked"> Anchors Away</a></li>
-            <li><a href="#Still going"> Going, going....</a></li>
-            <li><a href ="#Ocean"> Gone!</a></li>
-        </ul>
-        
-        <p> There will be many words here about rivers and dams.  
-            I will talk about how the water moves.  Also, how 
-            water doesn't move cuz well... there is a dam there. </p>
 
-        <h2><b>Dam! The shape of change</b></h2>
+    <!-- Main homepage body -->
+    <body class="home-page">
+
+        <!-- Website header -->
+        <header class="site-header">
+
+            <!-- Main title and subtitle -->
+            <h1 id="theTop">
+                THIS DAM THING:
+                <span class="subtitle">How Dams Change Our Rivers</span>
+            </h1>
+
+            <!-- Website creator credit -->
+            <p class="creator-credit">A project written and designed by Keenan Roberts</p>
+
+            <!-- Main website navigation -->
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="Pages/about.html">About</a>
+                <a href="Pages/history.html">History of Dams</a>
+                <a href="Pages/river_impact.html">River Impact</a>
+                <a href="Pages/faqs.html">FAQs</a>
+                <a href="Pages/contact.html">Contact</a>
+
+                <!-- Dropdown menu for additional pages -->
+                <div class="dropdown">
+                    <button class="drop-button">More &#9662;</button>
+
+                    <div class="dropdown-content">
+                        <a href="Pages/copyright.html">Copyrights</a>
+                        <a href="Pages/donate.html">Donate To</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+         <!-- Main homepage content -->
+        <main class="home-content">
+
+            <!-- Hero section -->
+            <section class="hero">
+
+                <!-- Hero image and caption -->
+                <div class="hero-image">
+                    <img src="Images/river_hero.jpg" alt="A wide view of a river flowing through a natural landscape">
+
+                    <p class="image-caption">
+                        Aerial view of a river in Aosta, Italy.
+                        Photo by Mario Álvarez via Unsplash.
+                    </p>
+                </div>
+
+                <!-- Introduction text -->
+                <div class="hero-content">
+                    <h2>Rivers Are More Than Water</h2>
+
+                    <p>
+                        Rivers shape the land, support wildlife, and provide water 
+                        for communities.  Dams give us ways to control and use that 
+                        water, but they also change how rivers naturally function.
+                    </p>
+
+                    <p>
+                        So, what happens when we put a dam in the middle of a river?  
+                        Let's explore how dams work, why we build them, and how they 
+                        affect the rivers around us.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
             
-        <p> 
-            This time we are talking about how the shape of the river 
-            and the land has changed over time.  Sometimes the river turns on itself
-            and completely rewrites its own story.
-        </p>
-        <h2><i>Is it the Dam people?</i></h2>
+            <section class="why-dams">
 
-        <img 
-            src="Images\Big_Dam.jpg"
-            alt="A big dam"
-            title="Dam, that's a big dam"/>
+                <!-- Section heading and intro-->
+                <h2>Why Do We Build Dams?</h2>
 
-        <h3>Why Are Dams Built?</h3>
-        
-        <ul>
-            <li>Flood Control</li>
-            <li>Hydoelectric Power</li>
-            <li>Water Storage</li>
-            <li>Irrigation</li>
-            <li>Recreation</li>
-        </ul>
+                <p>
+                    Dams have been built for centuries to help people manage 
+                    water and use the power of rivers.  Today, they serve several 
+                    important purposes.
+                </p>
+                
+                <!-- Grid containing the five main purposes of dams -->
+                <div class="benefit-grid">
 
-        <h2><i>How Hydroelectric Power Works</i></h2>
+                    <!-- Flood control card-->
+                    <div class="benefit-card">
+                        <img src="Images/flood_control.jpg"
+                            alt="Dam managing water levels during high water">
+                        
+                        <h3>Flood Control</h3>
 
-        <ol>
-            <li>Water is stored behind the dam.</li>
-            <li>Water is released through the dam.</li>
-            <li>The moving water turns a turbine.</li>
-            <li>The turbine powers a generator.</li>
-            <li>The generator produces electricity.</li>
-        </ol>
+                        <p>
+                            Managing water levels to help reduce flooding.
+                        </p>
+                    </div>
 
-        <h2><i>'Change This Title to Something about Links'</i></h2>
+                    <!-- Hydroelectric power card -->
+                    <div class="benefit-card">
+                        <img src="Images/hydroelectric.jpg"
+                            alt="Hydroelectric dam generating electricity">
 
-        <ul>
-            <li>
-                <!-- Link to a search page for dam images -->
-                <a href="https://www.pexels.com/search/dam/"> Some Dam Pictures </a>
-            </li>
-            <li>
-                <!-- Link to a page with bad news about old dams -->
-                <a href="https://www.theswaddle.com/thousands-of-large-old-dams-in-india-pose-threat-to-downstream-populations-un-report">
-                    Dam! That's not good!
+                        <h3>Hydroelectric Power</h3>
+
+                        <p>
+                            Using moving water to generate electricity.
+                        </p>
+                    </div>
+
+                    <!-- Water storage card -->
+                    <div class="benefit-card">
+                        <img src="Images/water_storage.jpg"
+                            alt="Reservoir storing water behind a dam">
+
+                        <h3>Water Storage</h3>
+
+                        <p>
+                            Storing water for communities and dry periods.
+                        </p>
+                    </div>
+
+                    <!-- Irrigation card -->
+                    <div class="benefit-card">
+                        <img src="Images/irrigation.jpg"
+                            alt="Agricultural fields receiving irrigation water">
+
+                        <h3>Irrigation</h3>
+
+                        <p>
+                            Supplying water to farms and crops.
+                        </p>
+                    </div>
+
+                    <!-- Recreation card -->
+                    <div class="benefit-card">
+                        <img src="Images/recreation.jpg"
+                            alt="People enjoying recreational activities on a reservoir">
+
+                        <h3>Recreation</h3>
+
+                        <p>
+                            Creating reservoirs for boating, fishing, and other activities.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+             <!-- Dam environmental impact section -->
+            <section class="dam-impact">
+                <h2>The Other Side of the Dam</h2>
+
+                <p>
+                    While dams provide many benefits, they can also change 
+                    the natural behavior of a river.  Blocking or controlling 
+                    water flow can affect wildlife, habitats, water quality, 
+                    and the movement of sediment downstream.
+                </p>
+
+                <p>
+                    These changes can reach far beyond the dam itself, 
+                    affecting entire ecosystems and the communities that 
+                    depend on healthy rivers.
+                </p>
+
+                <p>
+                    Understanding these effects is an important part of 
+                    deciding how dams should be built, operated, and managed.
+                </p>
+            </section>
+
+            <!-- Website project navigation section -->
+            <section class="explore-project">
+                <h2>Explore the Project</h2>
+
+                <p>
+                    There is more to the story than just building a dam. 
+                    Explore the history, environmental effects, and reasons 
+                    behind one of humanity's most influential structures.
+                </p>
+
+                <!-- Links to the main website sections -->
+                <ul>
+                    <li>
+                        <strong>History of Dams:</strong>
+                        Discover how dam construction has changed over thousands of years.
+                        <a href="Pages/history.html">Explore the history</a>
+                    </li>
+                    <li>
+                        <strong>River Impact:</strong>
+                        Learn how dams affect rivers, wildlife, and surrounding ecosystems.
+                        <a href="Pages/river_impact.html">Explore river impact</a>
+                    </li>
+                    <li>
+                        <strong>About this Project:</strong>
+                        Learn about why this website was created and what it aims to cover.
+                        <a href="Pages/about.html">About the project</a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Interactive dam animation section -->
+            <section class="interactive-feature">
+                <h2>See How a Dam Works</h2>
+
+                <p>
+                    A dam is more than a wall holding back water.  
+                    Explore how a dam gate controls the flow of water 
+                    and changes the movement of a river.
+                </p>
+
+                <a href="Pages/dam_animation.html">
+                    Explore the Dam Animation
                 </a>
-            </li>
-            <li>
-                <!-- Link to my interactive dam page -->
-                <a href="Pages/dam_animation.html">Check Out How A Dam Gate Operates</a>
-            </li>
-        </ul>
-        
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p id="Skip">-Sorry just skipping lines to work on relative links</p>
-        
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p id="Tricked">-Tricked ya into thinking that the Dam might end here.</p>
-        
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
+            </section>
 
-        
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p id="Still going">-Still going.... I bet you wish you had and anchor 
-            that would skip us to here.</p>
-        
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p>----------------------------------</p>
-        <p id="Ocean">-HEY!!! WE MADE IT TO THE OCEAN!!!</p>
-        <p><a href="#theTop"> Return to the Top</a></p>
-
+        </main>
     </body>
 </html>
