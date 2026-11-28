@@ -226,5 +226,36 @@
             </section>
 
         </main>
+
+        <!-- Website visitor counter -->
+        <footer class="site-footer">
+            <p>
+                Visitors:
+                <span id="visitor-count"></span>
+            </p>
+        </footer>
+
+        <!-- GoatCounter tracking script -->
+        <script data-goatcounter="https://thisdamthing.goatcounter.com/count"
+                src="https://gc.zgo.at/count.js"></script>
+        
+        <!-- Display total website visitors -->
+        <script>
+            fetch('https://thisdamthing.goatcounter.com/counter/TOTAL.json')
+                .then(response => {
+                    if(!response.ok) {
+                        throw new Error('Could not retrieve visitor count');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    document.querySelector('#visitor-count').textContent = data.count;
+                })
+                .catch(errort => {
+                    document.querySelector('#visitor-count').textContent = 'Unavailable';
+                    console.error('Visitor count error:', error);
+                });
+        </script>        
+
     </body>
 </html>
