@@ -54,17 +54,6 @@
         display: block;
     }
 
-    /* Selects the element with the moving box class */
-    .moving_box {
-
-        /* Sets the width of the box to 100 pixels */
-        width: 100px;
-        /* Sets the height of the box to 100 pixels */
-        height: 100px;
-        /* Gives the box a blue background */
-        background-color: rgb(0, 240, 240);
-    }
-
     /* Main navigation bar */
     .main-nav {
         display:flex;
@@ -73,7 +62,7 @@
         gap: 12px;
         background-color:var(--forest-green);
         padding: 12px;
-        border-radius: 8pxl
+        border-radius: 8px;
     }
 
     /* Navigation links */
@@ -125,130 +114,6 @@
         position:relative;
     }
 
-    /* Homepage section styling */
-    .home-content section {
-        margin: 35px 0;
-        padding: 25px;
-        background-color:white;
-        border-radius: 12px;
-    }
-
-    /* Section heading */
-    .home-content h2 {
-        font-family:'Courier New', Courier, monospace;
-        color: var(--forest-green);
-        margin-top: 0;
-    }
-    
-    /* Homepage hero section */
-    .hero {
-        background-color:var(--sage-green) !important;
-        padding:40px;
-        border-radius: 12px;
-    }
-
-    .hero h2 {
-        font-size: 28px;
-    }
-
-    .hero p {
-        font-size: 17px;
-    }
-
-    /* Homepage lists */
-    .home-content ul {
-        padding-left: 25px;
-    }
-
-    .home-content li {
-        margin-bottom: 10px;
-        line-height: 1.6;
-    }
-
-    /* Homepage links */
-    .home-content a {
-        color:var(--river-blue);
-        font-weight:bold;
-        text-decoration: none;
-        border-bottom: 2px solid var(--prairie-gold);
-        transition: 0.3s;
-    }
-
-    .home-content a:hover {
-        color:var(--forest-green);
-        border-bottom-color:var(--forest-green);
-    }
-
-    /* Interactive feature */
-    .interactive-feature {
-        text-align:center;
-        background-color:var(--river-blue) !important;
-        color:white;
-    }
-
-    .interactive-feature h2 {
-        color:white;
-    }
-
-    .interactive-feature a {
-        display:inline-block;
-        margin-top: 15px;
-        padding: 12px 20px;
-        background-color:var(--prairie-gold);
-        color:var(--forest-green);
-        border:none;
-        border-radius: 6px;
-    }
-
-    .interactive-feature a:hover {
-        background-color:var(--warm-sand);
-        border:none;
-    }
-
-    /* Hero banner layout */
-    .hero {
-        display:block;
-        padding: 0 !important;
-        overflow: hidden;
-    }
-
-    .hero-content {
-        padding: 35px 60px;
-        text-align: center;
-        max-width: 850px;
-        margin: 0 auto;
-    }
-
-    .hero-content h2 {
-        font-size: 28px;
-        margin-bottom: 15px;
-    }
-
-    .hero-content p {
-        font-size: 17px;
-        line-height: 1.8;
-    }
-
-    .hero-image {
-        width: 100%;
-    }
-
-    .hero-image img {
-        display:block;
-        width: 100%;
-        height: 420px;
-        object-fit: cover;
-        border-radius: 0px;
-    }
-
-    .image-caption {
-        font-size: 12px;
-        font-style:italic;
-        text-align:center;
-        color:var(--forest-green);
-        margin-top: 8px;
-    }
-
     /* Main website header */
     .site-header {
         background-color:var(--forest-green);
@@ -276,12 +141,6 @@
         background-color: transparent;
         border-radius: 0;
         padding: 8px 0;
-    }
-
-    /* Remove space between header and hero image and keep it square against the header */
-    .home-content .hero {
-        margin-top: 0;
-        border-radius: 0;
     }
 
     /* Website footer */
@@ -313,157 +172,3 @@
         position: relative;
         top: 1px;
     }
-
-
-
-    /* --------------------------- Below is all for the dam animation page --------------------------------- */
-
-    /* Main container for the dam illustration */
-    .dam-scene {
-
-        /* Give the scene a fixed working area */
-        width: 700px;
-        height: 350px;
-
-        /* Creates a light blue sky background */
-        background-color:lightblue;
-
-        /* Allows us to position the dam pieces inside this area */
-        position: relative;
-
-        /* Hides anything that accidently extends outside the scene */
-        overflow:hidden;
-    }
-
-    /* Water held behind the dam */
-    .reservoir {
-
-        /* Sets the size of the reservoir */
-        width: 280px;
-        height: 180px;
-
-        /* Gives the water the blue color */
-        background-color:var(--river-blue);
-
-        /* Positions the water toward the left side */
-        position:absolute;
-        left: 0;
-        bottom: 0;   
-    }
-
-    /* Main concrete dam wall */
-    .dam-wall {
-
-        /* Sets the dam's dimensions */
-        width: 120px;
-        height: 280px;
-
-        /* Gives the dam the gray color */
-        background-color:gray;
-
-        /* Positions the dam near the center */
-        position: absolute;
-        left: 280px;
-        bottom: 0;
-    }
-
-    /* Dark opening where water exits the dam */
-    .dam-opening {
-        width: 70px;
-        height: 90px;
-        background-color: #222;
-
-        /* Positions the opening inside the concrete wall */
-        position: absolute;
-        left: 25px;
-        bottom: 0;
-
-        /* Gives the opening a subtle inner edge */
-        border: 3px solid #333;
-    }
-
-    /* Movable gate inside the dam */
-    .dam-gate {
-
-        /* Sets the gate's dimensions */
-        width: 70px;
-        height: 90px;
-
-        /* Gives the gate a darger metal color */
-        background-color:dimgray;
-
-        /* Positions the gate inside the dam wall */
-        position:absolute;
-        left: 25px;
-        bottom: 0;
-
-        /* Rounds the bottom corners slightly */
-        border-radius: 4px;
-
-        /* Adds a subtle border to define the metal gate */
-        border: 3px solid #444;
-    }
-
-    /* Area where water will flow out */
-    .water-outlet {
-
-        /* Sets the outlet's starting dimensions */
-        width: 200px;
-        height: 40px;
-
-        /* Sets the water color to blue */
-        background-color:var(--river-blue);
-
-        /* Sets the position to the right of the dam */
-        position:absolute;
-        left: 305px;
-        bottom: 0;
-
-        /* Rounds the water's edges */
-        border-radius: 50% 50% 0 0;
-
-        z-index: 2;
-
-        /* Creates alternating shades of blue */
-        background-image:repeating-linear-gradient(110deg, var(--river-blue) 0px, var(--river-blue) 20px, dodgerblue 25px, lightblue 40px);
-
-        /* Sets the size of the repeating water pattern */
-        background-size: 100px 100%;
-    }
-
-    /* Shared appearance for all the water droplets */
-    .droplet {
-
-        /* Sets the width, height, and color for each droplet */
-        width: 18px;
-        height: 18px;
-        background-color:deepskyblue;
-
-        /* Makes the droplet circular */
-        border-radius: 50%;
-
-        /* Allows independent positioning */
-        position:absolute;
-    }
-
-    /* Position the first droplet */
-    .droplet-one {
-        left: 20px;
-        top: -10px;
-    }
-
-    /* Position the second droplet */
-    .droplet-two {
-        left: 80px;
-        top: 5px;
-    }
-
-    /* Position the third droplet */
-    .droplet-three {
-        left: 145px;
-        top: -5px;
-    }
-
-
-
-

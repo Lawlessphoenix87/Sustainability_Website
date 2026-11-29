@@ -1,45 +1,148 @@
-/* Select the lvl 1 headers */
-h1 {
-    /* Animation that will fade in the header */
-    animation: fadeIn 3s ease-in;
+/* Main container for the dam illustration */
+.dam-scene {
+
+    /* Give the scene a fixed working area */
+    width: 700px;
+    height: 350px;
+
+    /* Creates a light blue sky background */
+    background-color:lightblue;
+
+    /* Allows us to position the dam pieces inside this area */
+    position: relative;
+
+    /* Hides anything that accidently extends outside the scene */
+    overflow:hidden;
 }
 
-    /* Defines the animation named fadeIn */
-    @keyframes fadeIn {
+/* Water held behind the dam */
+.reservoir {
 
-        /* Starting point: completely transparent */
-        from {
-            opacity: 0;
-        }
+    /* Sets the size of the reservoir */
+    width: 280px;
+    height: 180px;
 
-        /* Ending point: completely visible */
-        to {
-            opacity: 1;
-        }
+    /* Gives the water the blue color */
+    background-color:var(--river-blue);
+
+    /* Positions the water toward the left side */
+    position:absolute;
+    left: 0;
+    bottom: 0;   
+}
+
+/* Main concrete dam wall */
+.dam-wall {
+
+    /* Sets the dam's dimensions */
+    width: 120px;
+    height: 280px;
+
+    /* Gives the dam the gray color */
+    background-color:gray;
+
+    /* Positions the dam near the center */
+    position: absolute;
+    left: 280px;
+    bottom: 0;
+}
+
+/* Dark opening where water exits the dam */
+.dam-opening {
+    width: 70px;
+    height: 90px;
+    background-color: #222;
+
+    /* Positions the opening inside the concrete wall */
+    position: absolute;
+    left: 25px;
+    bottom: 0;
+
+    /* Gives the opening a subtle inner edge */
+    border: 3px solid #333;
     }
 
-/* Select the moving box (for early practice and not on page anymore) */
-.moving_box {
-        /* Runs the moveRight animation over 4 seconds infinitely */
-        animation: moveRight 4s linear infinite;
+/* Movable gate inside the dam */
+.dam-gate {
 
-        /* Alternate movement direction between left and right */
-        animation-direction: alternate;
-    }
+    /* Sets the gate's dimensions */
+    width: 70px;
+    height: 90px;
 
-    /* Defines the movement animation */
-    @keyframes moveRight {
+    /* Gives the gate a darger metal color */
+    background-color:dimgray;
 
-        /* Starting position */
-        from {
-            transform: translateX(0px);
-        }
+    /* Positions the gate inside the dam wall */
+    position:absolute;
+    left: 25px;
+    bottom: 0;
 
-        /* Ending position */
-        to {
-            transform:translateX(300px);
-        }
-    }
+    /* Rounds the bottom corners slightly */
+    border-radius: 4px;
+
+    /* Adds a subtle border to define the metal gate */
+    border: 3px solid #444;
+}
+
+/* Area where water will flow out */
+.water-outlet {
+
+    /* Sets the outlet's starting dimensions */
+    width: 200px;
+    height: 40px;
+
+    /* Sets the water color to blue */
+    background-color:var(--river-blue);
+
+    /* Sets the position to the right of the dam */
+    position:absolute;
+    left: 305px;
+    bottom: 0;
+
+    /* Rounds the water's edges */
+    border-radius: 50% 50% 0 0;
+
+    z-index: 2;
+
+    /* Creates alternating shades of blue */
+    background-image:repeating-linear-gradient(110deg, var(--river-blue) 0px, var(--river-blue) 20px, dodgerblue 25px, lightblue 40px);
+
+    /* Sets the size of the repeating water pattern */
+    background-size: 100px 100%;
+}
+
+/* Shared appearance for all the water droplets */
+.droplet {
+
+    /* Sets the width, height, and color for each droplet */
+    width: 18px;
+    height: 18px;
+    background-color:deepskyblue;
+
+    /* Makes the droplet circular */
+    border-radius: 50%;
+
+    /* Allows independent positioning */
+    position:absolute;
+}
+
+/* Position the first droplet */
+.droplet-one {
+    left: 20px;
+    top: -10px;
+}
+
+/* Position the second droplet */
+.droplet-two {
+    left: 80px;
+    top: 5px;
+}
+
+/* Position the third droplet */
+.droplet-three {
+    left: 145px;
+    top: -5px;
+}
 
 /* Select the dam gate */
 .dam-gate {
