@@ -9,7 +9,8 @@ body {
 }
 
 /* Copyright and image credits panel */
-.credits-content {
+.credits-content,
+.page-content {
     max-width: 850px;
     margin: 25px auto;
     padding: 25px;
