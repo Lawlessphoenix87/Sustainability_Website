@@ -1,0 +1,19 @@
+/* Base styles for pages that load pages.css */
+body {
+    background-color: var(--warm-sand);
+    color: var(--forest-green);
+    margin: 0;
+    padding: 15px;
+    font-family: 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+}
+
+/* Copyright and image credits panel */
+.credits-content {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color:white;
+    border-radius: 12px;
+    line-height: 1.6;
+}

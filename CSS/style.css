@@ -8,7 +8,8 @@
     }
 
     /* Overall appearance of the homepage*/
-    .home-page {
+    .home-page,
+    .content-page {
         background-color: var(--warm-sand);
         color: var(--forest-green);
         width: 100%;
@@ -172,3 +173,5 @@
         position: relative;
         top: 1px;
     }
+
+    
