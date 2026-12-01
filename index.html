@@ -48,7 +48,7 @@
             </nav>
         </header>
 
-         <!-- Main homepage content -->
+        <!-- Main homepage content -->
         <main class="home-content">
 
             <!-- Hero section -->
@@ -56,7 +56,7 @@
 
                 <!-- Hero image and caption -->
                 <div class="hero-image">
-                    <img src="Images/river_hero.jpg" alt="A wide view of a river flowing through a natural landscape">
+                    <img src="Images/river_hero.jpg" alt="The Yellowstone River winds through Hayden Valley.">
 
                     <p class="image-caption">
                         The Yellowstone River winds through Hayden Valley 
@@ -83,8 +83,6 @@
                 </div>
 
             </section>
-
-        </main>
             
             <section class="why-dams">
 
@@ -257,7 +255,7 @@
                 .then(data => {
                     document.querySelector('#visitor-count').textContent = data.count;
                 })
-                .catch(errort => {
+                .catch(error => {
                     document.querySelector('#visitor-count').textContent = 'Unavailable';
                     console.error('Visitor count error:', error);
                 });
