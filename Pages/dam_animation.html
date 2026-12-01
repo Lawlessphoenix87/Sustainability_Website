@@ -1,46 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <!-- Tell the browser which character endcoding to use -->
-    <meta charset="UTF-8">
+    <head>
+        <!-- Tell the browser which character endcoding to use -->
+        <meta charset="UTF-8">
 
-    <!-- Set the title displayed on the browser tab -->
-    <title>Animation Practice</title>
+        <!-- Set the title displayed on the browser tab -->
+        <title>Animation Practice</title>
 
-    <!-- Go up one folder, enter CSS folder, load the general styling -->
-    <link rel="stylesheet" href="../CSS/style.css">
-    <!-- Go up one folder, enter CSS folder, load animation-specific styling-->
-    <link rel="stylesheet" href="../CSS/animations.css">
-</head>
+        <!-- Go up one folder, enter CSS folder, load the general styling -->
+        <link rel="stylesheet" href="../CSS/style.css">
+        <!-- Go up one folder, enter CSS folder, load animation-specific styling-->
+        <link rel="stylesheet" href="../CSS/animations.css">
+    </head>
 
-<body>
-  <div class="dam-scene">
+    <body>
+        <!-- Page heading -->
+        <h1>How a Dam Gate Works</h1>
 
-    <!-- Water held behind the dam -->
-    <div class="reservoir">
-        <p>RESERVOIR</p>
-    </div>
+        <!-- Page navigation --> 
+        <nav class="main-nav">
+            <a href="../index.html">Back to Home</a>
+            <a href="river_impact.html">River Impact</a>
+        </nav>
 
-    <!-- Main concrete dam structure -->
-    <div class="dam-wall">
+        <!-- Animation instructions -->
+        <p>
+            The reservoir on the left holds water upstream of the dam.  
+            Move your mouse over the diagram to lift the gate and watch water 
+            flow through the outlet on the right.  Move your mouse away to 
+            close the gate.
+        </p>
 
-        <!-- Dark openning under the gate -->
-        <div class="dam-opening"></div>
+        <div class="dam-scene">
 
-        <!-- Gate that will eventually move -->
-        <div class="dam-gate"></div>
-    </div>
+            <!-- Water held behind the dam -->
+            <div class="reservoir">
+                <p>RESERVOIR</p>
+            </div>
+        
 
-    <!-- Area where water will flow out -->
-    <div class="water-outlet">
+            <!-- Main concrete dam structure -->
+            <div class="dam-wall">
 
-        <!-- Individual water droplets -->
-        <div class="droplet droplet-one"></div>
-        <div class="droplet droplet-two"></div>
-        <div class="droplet droplet-three"></div>
-    </div> 
+            <!-- Dark openning under the gate -->
+            <div class="dam-opening"></div>
 
-</body>
+            <!-- Gate that will eventually move -->
+            <div class="dam-gate"></div>
+        </div>
 
+        <!-- Area where water will flow out -->
+        <div class="water-outlet">
+
+            <!-- Individual water droplets -->
+            <div class="droplet droplet-one"></div>
+            <div class="droplet droplet-two"></div>
+            <div class="droplet droplet-three"></div>
+        </div> 
+    </body>
 </html>
