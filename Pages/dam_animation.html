@@ -6,58 +6,71 @@
         <meta charset="UTF-8">
 
         <!-- Set the title displayed on the browser tab -->
-        <title>Animation Practice</title>
+        <title>How Dams Change Our Rivers | THIS DAM THING</title>
 
-        <!-- Go up one folder, enter CSS folder, load the general styling -->
-        <link rel="stylesheet" href="../CSS/style.css">
         <!-- Go up one folder, enter CSS folder, load animation-specific styling-->
         <link rel="stylesheet" href="../CSS/animations.css">
+        <!-- Connects this page to the main style sheet -->
+        <link rel="stylesheet" href="../CSS/style.css">
+        <!-- Connects this page to the stylesheet for default pages -->
+        <link rel="stylesheet" href="../CSS/pages.css">
     </head>
 
     <body>
-        <!-- Page heading -->
-        <h1>How a Dam Gate Works</h1>
 
+        <!-- Main page heading -->
+        <h1>THIS DAM THING:</h1>
+        <h2>How a Dam Gate Works</h2>
+
+        <!-- Creator credit -->
+        <p class="creator-credit">
+            A project written and designed by Keenan Roberts
+        </p>
         <!-- Page navigation --> 
         <nav class="main-nav">
             <a href="../index.html">Back to Home</a>
             <a href="river_impact.html">River Impact</a>
         </nav>
 
-        <!-- Animation instructions -->
-        <p>
-            The reservoir on the left holds water upstream of the dam.  
-            Move your mouse over the diagram to lift the gate and watch water 
-            flow through the outlet on the right.  Move your mouse away to 
-            close the gate.
-        </p>
+        <!-- Keep the instruction and diagram in the shared content box -->
+        <main class="page-content animation-content">
+            
+            <!-- Animation instructions -->
+            <p>
+                The reservoir on the left holds water upstream of the dam.  
+                Move your mouse over the diagram to lift the gate and watch water 
+                flow through the outlet on the right as the reservoir level drops 
+                on the left.  Move your mouse away to close the gate and reset the 
+                diagram.
+            </p>
 
-        <div class="dam-scene">
+            <div class="dam-scene">
 
-            <!-- Water held behind the dam -->
-            <div class="reservoir">
-                <p>RESERVOIR</p>
-            </div>
+                <!-- Water held behind the dam -->
+                <div class="reservoir">
+                    <p>RESERVOIR</p>
+                </div>
 
-            <!-- Main concrete dam structure -->
-            <div class="dam-wall">
+                <!-- Main concrete dam structure -->
+                <div class="dam-wall">
 
-                <!-- Dark openning under the gate -->
-                <div class="dam-opening"></div>
+                    <!-- Dark openning under the gate -->
+                    <div class="dam-opening"></div>
 
-                <!-- Gate that will eventually move -->
-                <div class="dam-gate"></div>
-            </div>
+                    <!-- Gate that will eventually move -->
+                    <div class="dam-gate"></div>
+                </div>
         
 
-            <!-- Area where water will flow out -->
-            <div class="water-outlet">
+                <!-- Area where water will flow out -->
+                <div class="water-outlet">
 
-                <!-- Individual water droplets -->
-                <div class="droplet droplet-one"></div>
-                <div class="droplet droplet-two"></div>
-                <div class="droplet droplet-three"></div>
+                    <!-- Individual water droplets -->
+                    <div class="droplet droplet-one"></div>
+                    <div class="droplet droplet-two"></div>
+                    <div class="droplet droplet-three"></div>
+                </div>
             </div>
-        </div>
+        </main>
     </body>
 </html>

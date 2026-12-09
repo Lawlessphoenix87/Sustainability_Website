@@ -28,7 +28,15 @@
     /* Positions the water toward the left side */
     position:absolute;
     left: 0;
-    bottom: 0;   
+    bottom: 0;
+
+    /* Smoothly lower and raise the water level */
+    transition: height 2s ease-in-out;
+}
+
+/* Lower the upstream water level while the gate is open */
+.dam-scene:hover .reservoir {
+    height: 110px;
 }
 
 /* Main concrete dam wall */
@@ -229,4 +237,15 @@
 
 .dam-scene:hover .droplet-three {
     animation-delay: 0.6s;
+}
+
+/* Center the instructions and labels on the animation page */
+.animation-content {
+    text-align:center;
+    overflow-x:auto;
+}
+
+/* Center the diagram when there is room for its full width */
+.dam-scene {
+    margin: 0 auto;
 }
